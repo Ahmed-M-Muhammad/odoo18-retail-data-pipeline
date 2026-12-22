@@ -1,0 +1,11 @@
+Name,Internal Reference,Product Type,Available in POS,Track Inventory,Invoicing Policy,Unit of Measure,Sales Price,Cost,Product Category,Sub Category,Point of Sale Category,Vendors/Vendor,Product Attributes/Attribute,Product Attributes/Values
+Nomad Travel Bag - Large,VEL001-BLK-L,Goods,TRUE,TRUE,Delivered quantities,Units,580.00,580.00,Consignment / Bags,Bags,Bags,Veloce Leather,Color,Black
+,,,,,,,,,,,,,Size,L
+Nomad Travel Bag - Medium,VEL002-BLK-M,Goods,TRUE,TRUE,Delivered quantities,Units,480.00,480.00,Consignment / Bags,Bags,Bags,Veloce Leather,Color,Black
+,,,,,,,,,,,,,Size,M
+Canvas Zip Pouch,,Goods,TRUE,TRUE,Delivered quantities,Units,210.00,210.00,Consignment / Bags,Pouches,Bags,Veloce Leather,Color,"Black,Navy,Pink"
+,,,,,,,,,,,,,Size,M
+Sculpted Drop Choker,CLM001-GLD-OS,Goods,TRUE,TRUE,Delivered quantities,Units,1850.00,1850.00,Consignment / Jewelry,Choker,Jewelry,Casa Lumina,Color,Gold
+,,,,,,,,,,,,,Size,OS
+Amber Musk Eau de Parfum - 100ml,MVR001-100ML,Goods,TRUE,TRUE,Delivered quantities,Units,920.00,920.00,Consignment / Perfumes,Fragrance,Perfumes,Maison Verve,Size,100ML
+Amber Musk Eau de Parfum - 10ml,MVR002-10ML,Goods,TRUE,TRUE,Delivered quantities,Units,195.00,195.00,Consignment / Perfumes,Fragrance,Perfumes,Maison Verve,Size,10ML
